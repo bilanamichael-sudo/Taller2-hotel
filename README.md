@@ -8,17 +8,10 @@ Aplicación Spring Boot con JPA, MySQL, Thymeleaf, API REST y generación de rep
 - MySQL 8
 - IntelliJ IDEA (recomendado)
 
-## Configuración
-1. Abre el proyecto en IntelliJ como proyecto Maven.
-2. Abre `src/main/resources/application.properties`.
-3. Cambia `spring.datasource.password=CAMBIA_TU_CLAVE` por la contraseña de tu MySQL.
-4. Ejecuta `HotelGestionApplication`.
-
-La base `hotel_db` y las tablas se generan automáticamente gracias a `createDatabaseIfNotExist=true` y `ddl-auto=update`.
 
 ## Interfaz
-- Inicio: http://localhost:8080/
-- Reporte PDF: http://localhost:8080/reportes/reservas.pdf
+- Inicio: http://localhost:8081/
+- Reporte PDF: http://localhost:8081/reportes/reservas.pdf
 
 ## API REST (CRUD)
 Cada recurso dispone de GET, GET por ID, POST, PUT y DELETE:
